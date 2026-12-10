@@ -1,0 +1,44 @@
+# Demonstracao de remocao (arvore de altura 3 com 25 chaves)
+CREATE demo
+INSERT 10 "Aluno10" "Computacao"
+INSERT 20 "Aluno20" "Computacao"
+INSERT 30 "Aluno30" "Computacao"
+INSERT 40 "Aluno40" "Computacao"
+INSERT 50 "Aluno50" "Computacao"
+INSERT 60 "Aluno60" "Computacao"
+INSERT 70 "Aluno70" "Computacao"
+INSERT 80 "Aluno80" "Computacao"
+INSERT 90 "Aluno90" "Computacao"
+INSERT 100 "Aluno100" "Computacao"
+INSERT 110 "Aluno110" "Computacao"
+INSERT 120 "Aluno120" "Computacao"
+INSERT 130 "Aluno130" "Computacao"
+INSERT 140 "Aluno140" "Computacao"
+INSERT 150 "Aluno150" "Computacao"
+INSERT 160 "Aluno160" "Computacao"
+INSERT 170 "Aluno170" "Computacao"
+INSERT 180 "Aluno180" "Computacao"
+INSERT 190 "Aluno190" "Computacao"
+INSERT 200 "Aluno200" "Computacao"
+INSERT 210 "Aluno210" "Computacao"
+INSERT 220 "Aluno220" "Computacao"
+INSERT 230 "Aluno230" "Computacao"
+INSERT 240 "Aluno240" "Computacao"
+INSERT 250 "Aluno250" "Computacao"
+SHOW INDEX
+TRACE ON
+DELETE 999
+DELETE 250
+DELETE 190
+DELETE 90
+SHOW INDEX
+DELETE 20
+DELETE 10
+DELETE 30
+DELETE 40
+DELETE 50
+DELETE 60
+DELETE 70
+SHOW INDEX
+LIST
+EXIT

@@ -1,0 +1,28 @@
+# T1-T3: insercao sem overflow, overflow, split, promocao, propagacao, nova raiz
+CREATE t_insercao
+# --- insercao sem overflow: a raiz (folha) comporta ate 4 chaves
+INSERT 10 "Ana" "Computacao"
+INSERT 20 "Bruno" "Engenharia"
+INSERT 30 "Carla" "Matematica"
+INSERT 40 "Diego" "Fisica"
+SHOW INDEX
+# --- overflow (5 chaves) -> split da raiz: 30 e promovida, altura passa a 2
+INSERT 50 "Elisa" "Computacao"
+SHOW INDEX
+# --- novo split de folha; promocao de 60 para a raiz (sem overflow no pai)
+INSERT 60 "Fabio" "Engenharia"
+INSERT 70 "Gabi" "Letras"
+INSERT 80 "Hugo" "Quimica"
+SHOW INDEX
+# --- continua inserindo ate o split se propagar ate a raiz (altura 3)
+INSERT 90 "Iara" "Computacao"
+INSERT 100 "Joao" "Direito"
+INSERT 110 "Katia" "Medicina"
+INSERT 120 "Lucas" "Computacao"
+INSERT 130 "Maria" "Biologia"
+INSERT 140 "Nina" "Fisica"
+INSERT 150 "Otavio" "Quimica"
+INSERT 160 "Paula" "Letras"
+INSERT 170 "Rui" "Computacao"
+SHOW INDEX
+EXIT

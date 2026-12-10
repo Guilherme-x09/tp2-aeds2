@@ -1,0 +1,25 @@
+# Demonstracao de insercao: sem overflow, split, promocao, split da raiz,
+# propagacao de split e aumento de altura.
+CREATE demo
+TRACE ON
+INSERT 10 "Ana" "Computacao"
+INSERT 20 "Bruno" "Engenharia"
+INSERT 30 "Carlos" "Computacao"
+INSERT 40 "Daniela" "Matematica"
+INSERT 50 "Eduardo" "Fisica"
+SHOW INDEX
+INSERT 60 "Fabio" "Computacao"
+INSERT 70 "Gabriela" "Engenharia"
+INSERT 80 "Heitor" "Computacao"
+INSERT 90 "Iris" "Matematica"
+INSERT 100 "Joao" "Fisica"
+INSERT 110 "Karla" "Computacao"
+INSERT 120 "Lucas" "Engenharia"
+INSERT 130 "Marina" "Computacao"
+INSERT 140 "Nuno" "Matematica"
+INSERT 150 "Olga" "Fisica"
+INSERT 160 "Paulo" "Computacao"
+INSERT 170 "Quiteria" "Engenharia"
+SHOW INDEX
+INSERT 160 "Duplicado" "Teste"
+EXIT

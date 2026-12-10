@@ -1,0 +1,97 @@
+# T7-T12: remocao. Cada bloco usa um banco novo para o exemplo ficar isolado.
+
+# ---------- 1) remocao simples em folha (sem underflow) ----------
+CREATE t_rem_simples
+INSERT 10 "A" "X"
+INSERT 20 "B" "X"
+INSERT 30 "C" "X"
+INSERT 40 "D" "X"
+INSERT 50 "E" "X"
+INSERT 60 "F" "X"
+SHOW INDEX
+DELETE 60
+SHOW INDEX
+
+# ---------- 2) redistribuicao com o irmao DIREITO ----------
+# folha [10 20] fica com 1 chave; irmao [40 50 60] tem chaves sobrando
+CREATE t_rem_redist_dir
+INSERT 10 "A" "X"
+INSERT 20 "B" "X"
+INSERT 30 "C" "X"
+INSERT 40 "D" "X"
+INSERT 50 "E" "X"
+INSERT 60 "F" "X"
+DELETE 10
+SHOW INDEX
+
+# ---------- 3) redistribuicao com o irmao ESQUERDO ----------
+CREATE t_rem_redist_esq
+INSERT 10 "A" "X"
+INSERT 20 "B" "X"
+INSERT 30 "C" "X"
+INSERT 40 "D" "X"
+INSERT 50 "E" "X"
+INSERT 5 "F" "X"
+INSERT 6 "G" "X"
+SHOW INDEX
+DELETE 40
+SHOW INDEX
+
+# ---------- 4) chave em pagina INTERNA: troca pelo predecessor ----------
+CREATE t_rem_interna
+INSERT 10 "A" "X"
+INSERT 20 "B" "X"
+INSERT 30 "C" "X"
+INSERT 40 "D" "X"
+INSERT 50 "E" "X"
+INSERT 15 "F" "X"
+SHOW INDEX
+DELETE 30
+SHOW INDEX
+
+# ---------- 5) concatenacao + reducao da altura (raiz fica vazia) ----------
+CREATE t_rem_concat
+INSERT 10 "A" "X"
+INSERT 20 "B" "X"
+INSERT 30 "C" "X"
+INSERT 40 "D" "X"
+INSERT 50 "E" "X"
+SHOW INDEX
+DELETE 10
+SHOW INDEX
+
+# ---------- 6) underflow no pai, propagacao e reducao da altura (3 -> 2) ----------
+CREATE t_rem_propaga
+INSERT 10 "A" "X"
+INSERT 20 "B" "X"
+INSERT 30 "C" "X"
+INSERT 40 "D" "X"
+INSERT 50 "E" "X"
+INSERT 60 "F" "X"
+INSERT 70 "G" "X"
+INSERT 80 "H" "X"
+INSERT 90 "I" "X"
+INSERT 100 "J" "X"
+INSERT 110 "K" "X"
+INSERT 120 "L" "X"
+INSERT 130 "M" "X"
+INSERT 140 "N" "X"
+INSERT 150 "O" "X"
+INSERT 160 "P" "X"
+INSERT 170 "Q" "X"
+SHOW INDEX
+DELETE 10
+SHOW INDEX
+
+# ---------- 7) remover ate esvaziar a arvore ----------
+CREATE t_rem_tudo
+INSERT 1 "A" "X"
+INSERT 2 "B" "X"
+INSERT 3 "C" "X"
+DELETE 1
+DELETE 2
+DELETE 3
+DELETE 3
+SHOW INDEX
+LIST
+EXIT

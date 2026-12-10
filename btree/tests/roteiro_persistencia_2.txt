@@ -1,0 +1,9 @@
+# T13 (parte 2): NOVA execucao do programa; os dados antigos devem existir
+CREATE t_persist
+SELECT 20
+SELECT 40
+SHOW INDEX
+LIST
+INSERT 70 "Gabi" "Quimica"
+SELECT 70
+EXIT

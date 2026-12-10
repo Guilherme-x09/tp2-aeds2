@@ -1,0 +1,11 @@
+# T13 (parte 1): cria o banco, insere e ENCERRA o programa
+CREATE t_persist
+INSERT 10 "Ana" "Computacao"
+INSERT 20 "Bruno" "Engenharia"
+INSERT 30 "Carla" "Matematica"
+INSERT 40 "Diego" "Fisica"
+INSERT 50 "Elisa" "Computacao"
+INSERT 60 "Fabio" "Letras"
+DELETE 40
+SHOW INDEX
+EXIT

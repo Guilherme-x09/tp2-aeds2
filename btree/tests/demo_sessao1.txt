@@ -1,0 +1,14 @@
+CREATE alunos
+INSERT 10 "Ana" "Computacao"
+INSERT 30 "Carlos" "Engenharia"
+INSERT 20 "Bruno" "Computacao"
+INSERT 50 "Daniela" "Matematica"
+SELECT 20
+UPDATE 20 "Bruno Silva" "Sistemas"
+SELECT 20
+UPDATE 99 "Ninguem" "Nenhum"
+SELECT 99
+DELETE 30
+SHOW INDEX
+LIST
+EXIT

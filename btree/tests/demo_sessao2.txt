@@ -1,0 +1,7 @@
+# Segunda execucao: ./mini_banco alunos  (os dados anteriores devem continuar la)
+SELECT 20
+SELECT 10
+SELECT 30
+LIST
+SHOW INDEX
+EXIT

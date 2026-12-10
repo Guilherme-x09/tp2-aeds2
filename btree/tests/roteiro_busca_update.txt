@@ -1,0 +1,13 @@
+# T4-T6: SELECT existente/inexistente, UPDATE existente/inexistente, duplicada
+CREATE t_busca
+INSERT 25 "Maria Silva" "Computacao"
+INSERT 10 "Ana" "Computacao"
+INSERT 40 "Bruno" "Engenharia"
+SELECT 25
+SELECT 99
+UPDATE 25 "Maria Souza" "Sistemas de Informacao"
+SELECT 25
+UPDATE 99 "Fantasma" "Nenhum"
+INSERT 25 "Outra Maria" "Letras"
+LIST
+EXIT
